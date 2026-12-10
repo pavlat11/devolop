@@ -1,0 +1,12 @@
+.DS_Store
+node_modules/
+brand-smery.png
+*.log
+.data/
+.env
+.env.local
+uploads/
+.env.vercel.local
+.env*.local
+*.local.txt
+prezentace/nahled-*
